@@ -1,5 +1,16 @@
 Setting up QueryArrow on Ubuntu 14.04
 
+# Building QueryArrow
+1. Install stack
+2.
+    stack install --only-dependencies
+3.
+    make gen
+4. Install dev packages for sqlite and postgres
+5.
+    stack build
+
+# Installing databases
 
 CockroachDB beta-20160602:
 https://www.cockroachlabs.com/docs/install-cockroachdb.html
