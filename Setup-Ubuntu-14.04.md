@@ -3,17 +3,17 @@ Setting up QueryArrow on Ubuntu 14.04
 # Building QueryArrow
 1. Install stack
 
-2.
+2. Install dependencies
 
     stack install --only-dependencies
 
-3.
+3. Generate code
 
     make gen
 
 4. Install dev packages for sqlite and postgres
 
-5.
+5. Build
 
     stack build
 
