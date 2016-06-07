@@ -46,6 +46,6 @@ http://debian.neo4j.org/
 
 # Running
 ## cli
-`stack exec QueryArrow test/tdb3-1.json "DATA_NAME(x,y)" "x y"`
+`stack exec QueryArrow test/tdb3-1.json "DATA_NAME_2(x,y)" "x y"`
 ## zeromq
 `stack exec QueryArrow test/tdb3-1.json zmq <address>`
